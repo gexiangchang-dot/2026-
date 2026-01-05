@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园失物招领系统</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🎓 校园失物招领系统</h1>
+            <nav>
+                <a href="index.html">首页</a>
+                <a href="lost.html">失物登记</a>
+                <a href="found.html">招领登记</a>
+                <a href="matches.html">匹配结果</a>
+                <a href="notifications.html">通知</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>欢迎使用校园失物招领系统</h2>
+            <p>基于RNN智能匹配，快速找回您的失物</p>
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>智能匹配</h3>
+                    <p>使用RNN深度学习模型</p>
+                </div>
+                <div class="stat-card">
+                    <h3>快速推送</h3>
+                    <p>实时匹配结果通知</p>
+                </div>
+                <div class="stat-card">
+                    <h3>高效管理</h3>
+                    <p>便捷的信息管理</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-actions">
+            <h2>快速操作</h2>
+            <div class="action-buttons">
+                <a href="lost.html" class="btn btn-primary">登记失物</a>
+                <a href="found.html" class="btn btn-secondary">登记招领</a>
+                <a href="matches.html" class="btn btn-info">查看匹配</a>
+            </div>
+        </section>
+
+        <section class="recent-items">
+            <h2>最新失物</h2>
+            <div id="recent-lost-items" class="items-grid">
+                <p>加载中...</p>
+            </div>
+        </section>
+
+        <section class="recent-items">
+            <h2>最新招领</h2>
+            <div id="recent-found-items" class="items-grid">
+                <p>加载中...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 校园失物招领系统 | 基于RNN+MySQL开发</p>
+    </footer>
+
+    <script src="static/js/main.js"></script>
+</body>
+</html>

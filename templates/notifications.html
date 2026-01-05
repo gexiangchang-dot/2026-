@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>通知 - 校园失物招领系统</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🎓 校园失物招领系统</h1>
+            <nav>
+                <a href="index.html">首页</a>
+                <a href="lost.html">失物登记</a>
+                <a href="found.html">招领登记</a>
+                <a href="matches.html">匹配结果</a>
+                <a href="notifications.html" class="active">通知</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="notification-section">
+            <h2>系统通知</h2>
+            <div class="notification-controls">
+                <div class="form-group">
+                    <label for="user-id">学号</label>
+                    <input type="text" id="user-id" name="user_id" placeholder="请输入您的学号">
+                </div>
+                <button id="load-notifications-btn" class="btn btn-primary">加载通知</button>
+            </div>
+        </section>
+
+        <section class="notifications-list">
+            <h2>通知列表</h2>
+            <div id="notifications-container">
+                <p class="empty-message">请输入学号查看通知</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 校园失物招领系统 | 基于RNN+MySQL开发</p>
+    </footer>
+
+    <script src="static/js/notifications.js"></script>
+</body>
+</html>

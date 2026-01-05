@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>失物登记 - 校园失物招领系统</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🎓 校园失物招领系统</h1>
+            <nav>
+                <a href="index.html">首页</a>
+                <a href="lost.html" class="active">失物登记</a>
+                <a href="found.html">招领登记</a>
+                <a href="matches.html">匹配结果</a>
+                <a href="notifications.html">通知</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <h2>登记失物信息</h2>
+            <form id="lost-form">
+                <div class="form-group">
+                    <label for="user-id">学号</label>
+                    <input type="text" id="user-id" name="user_id" required placeholder="请输入您的学号">
+                </div>
+
+                <div class="form-group">
+                    <label for="item-name">物品名称</label>
+                    <input type="text" id="item-name" name="item_name" required placeholder="例如：手机、钱包、身份证">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">物品类别</label>
+                    <select id="category" name="category" required>
+                        <option value="">请选择类别</option>
+                        <option value="手机">手机</option>
+                        <option value="钱包">钱包</option>
+                        <option value="身份证">身份证</option>
+                        <option value="学生证">学生证</option>
+                        <option value="银行卡">银行卡</option>
+                        <option value="钥匙">钥匙</option>
+                        <option value="书包">书包</option>
+                        <option value="笔记本">笔记本</option>
+                        <option value="水杯">水杯</option>
+                        <option value="雨伞">雨伞</option>
+                        <option value="其他">其他</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">详细描述</label>
+                    <textarea id="description" name="description" rows="4" required placeholder="请详细描述物品特征，如颜色、品牌、外观特征等"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">丢失地点</label>
+                    <input type="text" id="location" name="location" required placeholder="例如：图书馆、食堂、教学楼">
+                </div>
+
+                <div class="form-group">
+                    <label for="lost-time">丢失时间</label>
+                    <input type="datetime-local" id="lost-time" name="lost_time" required>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">提交登记</button>
+                    <button type="reset" class="btn btn-secondary">重置</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="my-lost-items">
+            <h2>失物列表</h2>
+            <div id="my-lost-items-list" class="items-list">
+                <p>暂无登记记录</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 校园失物招领系统 | 基于RNN+MySQL开发</p>
+    </footer>
+
+    <script src="static/js/lost.js"></script>
+</body>
+</html>
